@@ -1,0 +1,14 @@
+uiautomator2>=3.0.0
+paramiko>=3.0.0
+pyserial>=3.5
+pyyaml>=6.0
+
+
+pytest>=7.4.0
+pytest-html>=4.0.0          # HTML报告
+pytest-xdist>=3.5.0         # 并行执行
+pytest-rerunfailures>=12.0  # 失败重试
+pytest-timeout>=2.2.0       # 超时控制
+pytest-order>=1.2.0         # 用例执行顺序
+pytest-env>=1.1.0           # 环境变量
+allure-pytest>=2.13.0       # Allure报告

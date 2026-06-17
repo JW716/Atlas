@@ -1,0 +1,11 @@
+
+execution:
+  iteration: 10
+  pass_rate: 95
+  timeout: 300
+
+ping:
+  host: '8.8.8.8'
+  count: 4
+  interval: 1
+  max_loss_percent: 10

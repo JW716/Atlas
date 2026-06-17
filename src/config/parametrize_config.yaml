@@ -1,0 +1,8 @@
+
+bluetooth_devices:
+  - name: "Sony WH-1000XM4"
+    expected_pairing_time: 5
+
+remote_keys:
+  - key: "up"
+    expected_time: 0.5
